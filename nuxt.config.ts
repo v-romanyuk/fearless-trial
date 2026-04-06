@@ -1,4 +1,5 @@
 import {
+  autoImportConfig,
   pagesConfig,
   typeScriptConfig
 } from './.config'
@@ -6,10 +7,14 @@ import {
 export default defineNuxtConfig({
   modules: [
     '@nuxt/eslint',
-    '@nuxt/fonts'
+    '@nuxt/fonts',
+    '@nuxtjs/prismic'
   ],
 
   pages: pagesConfig,
+
+  components: autoImportConfig.components,
+  imports: autoImportConfig.scripts,
 
   devtools: { enabled: true },
 
@@ -22,5 +27,23 @@ export default defineNuxtConfig({
   },
 
   compatibilityDate: '2025-07-15',
-  typescript: typeScriptConfig
+
+  typescript: typeScriptConfig,
+
+  fonts: {
+    families: [
+      {
+        name: 'Montserrat',
+        weights: [400, 500, 600, 700, 800, 900]
+      },
+      {
+        name: 'Montserrat Alternates',
+        weights: [700, 800, 900]
+      }
+    ]
+  },
+
+  prismic: {
+    endpoint: 'fearless-dev'
+  }
 })

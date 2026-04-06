@@ -1,0 +1,69 @@
+.text-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.5625rem;
+  font-weight: 800;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-bottom: 12px;
+}
+
+.text-eyebrow::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.text-eyebrow--on-light {
+  color: var(--color-orange);
+}
+
+.text-heading-display,
+.text-heading-display h1 {
+  font-size: 3.25rem;
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: white;
+}
+
+.text-heading-display-alt {
+  font-family: 'Montserrat Alternates', 'Montserrat', sans-serif;
+  font-weight: 800;
+  line-height: 0.88;
+  color: white;
+}
+
+.text-heading-display-alt--heavy {
+  font-weight: 900;
+  line-height: 0.95;
+}
+
+.text-stats {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: white;
+}
+
+.text-heading-section,
+.text-heading-section h1 {
+  font-size: 2.25rem;
+  font-weight: 900;
+  line-height: 1.0;
+  letter-spacing: -0.01em;
+  color: white;
+}
+
+.text-ui-label {
+  font-size: 0.625rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}

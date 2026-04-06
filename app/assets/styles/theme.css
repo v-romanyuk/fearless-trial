@@ -1,0 +1,26 @@
+:root {
+  /* Color tokens (from brief) */
+  --color-purple-deep: #120020;
+  --color-purple: #5C3977;
+  --color-purple-dark: #3a2250;
+  --color-orange: #EE5340;
+  --color-orange-dark: #c93e2b;
+  --color-teal: #008C95;
+  --color-blue: #606EB2;
+  --color-off-white: #F5F2EE;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-purple-wash: #CCC4D5;
+
+  /* Spacing scale */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+  --space-2xl: 96px;
+  --space-3xl: 128px;
+
+  /* Layout */
+  --content-max: 1100px;
+}
