@@ -1,16 +1,5 @@
 # Fearless Dev Trial
 
-## Setup Instructions
-
-This project uses a Nuxt 3 starter kit with ESLint and TypeScript based on my architecture standard. Prerequisite: Node LTS installed.
-
-```
-npm install
-npm run dev
-```
-
-A working version is also deployed to Vercel: [softonix.org](https://softonix.org)
-
 ## Exploration of Prismic and Design System
 
 After analyzing the tech requirements, I explored the Prismic `case_study` type by querying it in Postman to understand the schema. The query chain I used:
@@ -87,3 +76,14 @@ Specifically, I used it for:
 3. **Accessibility validation** — Running `axe-core` via Playwright MCP to automatically check WCAG compliance, and calculating contrast ratios programmatically.
 4. **Code review** — Checking for logic errors, type mismatches, missing error handling, and security issues.
 5. **Requirements verification** — Validating that the final result matches all 7 technical requirements from the brief.
+
+## Setup Instructions
+
+Prerequisite: Node LTS installed.
+
+```
+npm install
+npm run dev
+```
+
+A working version is also deployed to Vercel: [softonix.org](https://softonix.org)
