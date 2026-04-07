@@ -14,7 +14,7 @@ useHead({
 </script>
 
 <template>
-  <main id="main-content" class="index-page">
+  <main class="index-page">
     <div class="container">
       <header class="index-page__header">
         <p class="text-eyebrow">Case Studies</p>
@@ -26,7 +26,7 @@ useHead({
         </p>
       </header>
 
-      <div v-if="caseStudies?.length" class="index-page__grid">
+      <div v-if="caseStudies?.length" id="main-content" class="index-page__grid">
         <NuxtLink
           v-for="study in caseStudies"
           :key="study.id"

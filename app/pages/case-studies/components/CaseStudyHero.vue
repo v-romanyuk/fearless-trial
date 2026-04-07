@@ -21,7 +21,7 @@ function formatTag (slug: KeyTextField): string {
 </script>
 
 <template>
-  <section class="hero" aria-label="Case study overview">
+  <section class="hero">
     <PrismicImage
       :field="image"
       class="hero__bg"
@@ -55,7 +55,6 @@ function formatTag (slug: KeyTextField): string {
         <div
           v-if="serviceLines?.length || solutions?.length"
           class="hero__bottom-tags"
-          aria-label="Categories"
         >
           <AppBadge
             v-for="(item, i) in serviceLines"

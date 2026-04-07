@@ -32,7 +32,7 @@ useHead({
 </script>
 
 <template>
-  <main id="main-content" class="case-study">
+  <main class="case-study">
     <CaseStudyHero
       :title="doc.title"
       :summary="doc.hero_summary"
@@ -44,7 +44,7 @@ useHead({
       :solutions="doc.solutions"
     />
 
-    <CaseStudyBody :slices="doc.body" />
+    <CaseStudyBody id="main-content" :slices="doc.body" />
   </main>
 </template>
 

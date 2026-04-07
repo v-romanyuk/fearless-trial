@@ -1,0 +1,75 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Skip to main content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - main [ref=e5]:
+      - generic [ref=e6]:
+        - img "Woman IT professional doing security check in server room" [ref=e7]
+        - generic [ref=e9]:
+          - generic [ref=e10]: defense
+          - heading "Ironbank Cybersecurity" [level=1] [ref=e13]
+          - paragraph [ref=e15]: Helping Ironbank scale security with Zero Trust and automation.
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - generic [ref=e19]: <50
+            - generic [ref=e20]: security findings across 50,000 lines of code.
+          - generic [ref=e21]:
+            - generic [ref=e22]: Engineering
+            - generic [ref=e23]: Identity Access
+            - generic [ref=e24]: Cloud Infrastructure
+      - generic [ref=e25]:
+        - region "Our approach" [ref=e26]:
+          - generic [ref=e27]:
+            - paragraph [ref=e28]: Our Approach
+            - generic [ref=e29]:
+              - article [ref=e30]:
+                - generic [ref=e31]:
+                  - paragraph [ref=e32]: Ironbank’s original platform struggled to keep pace with modern federal cybersecurity expectations.
+                  - paragraph [ref=e33]: These gaps created risk and made it harder to scale the system securely.
+              - article [ref=e34]:
+                - paragraph [ref=e36]: Fearless worked closely with the Ironbank team to build a more secure, resilient foundation, without compromising speed or flexibility.
+              - article [ref=e37]:
+                - generic [ref=e38]:
+                  - paragraph [ref=e39]: "We built continuous ATO pipelines with automated security scanning. By integrating tools like SonarQube, Fortify, Anchor, and TruffleHog into CI/CD pipelines, we helped the team:"
+                  - paragraph [ref=e40]: The approach passed initial ATO reviews with fewer than 50 findings across 50,000 lines of code.
+              - article [ref=e41]:
+                - paragraph [ref=e43]: We enforced strict identity and access management. Using Keycloak, AppGate, OpenID Connect, and MFA/CAC authentication, we implemented granular role-based access controls (RBAC). These controls prevent lateral movement and ensure only authorized users can access sensitive resources.
+              - article [ref=e44]:
+                - paragraph [ref=e46]: We protected data at rest and in transit. Mutual TLS within Kubernetes clusters, plus database encryption via AWS RDS and Secrets Manager, provided full-spectrum encryption and secure service communication.
+              - article [ref=e47]:
+                - generic [ref=e48]:
+                  - paragraph [ref=e49]: "We integrated proactive monitoring and forensic readiness. Centralized logging, real-time alerting with Grafana, and enhanced traceability gave the team the tools they needed. They can now:"
+                  - paragraph [ref=e50]: Vulnerability ingestion was redesigned to prevent lock contention and denial-of-service risks.
+              - article [ref=e51]:
+                - generic [ref=e52]:
+                  - paragraph [ref=e53]: With automated scanning, identity controls, and forensic tools built in from the start, Ironbank now operates with stronger defenses, lower risk, and greater agility.
+                  - paragraph [ref=e54]: The platform is well-positioned to meet the demands of evolving frameworks like NIST, FISMA, and FedRAMP, without slowing delivery or compromising control.
+        - region "Outcomes and impact" [ref=e55]:
+          - generic [ref=e56]:
+            - paragraph [ref=e57]: By the Numbers
+            - list [ref=e58]:
+              - listitem [ref=e59]:
+                - generic [ref=e60]: Zero Trust architecture
+                - paragraph [ref=e61]:
+                  - generic [ref=e62]: Zero Trust architecture —
+                  - text: enforced across services.
+              - listitem [ref=e63]:
+                - generic [ref=e64]: Faster, safer
+                - paragraph [ref=e65]:
+                  - generic [ref=e66]: Faster, safer —
+                  - text: vulnerability ingestion and patching.
+              - listitem [ref=e67]:
+                - generic [ref=e68]: Full forensic readiness
+                - paragraph [ref=e69]:
+                  - generic [ref=e70]: Full forensic readiness —
+                  - text: for cyber investigations.
+  - generic:
+    - img
+  - generic [ref=e71]:
+    - button "Toggle Nuxt DevTools" [ref=e72] [cursor=pointer]:
+      - img [ref=e73]
+    - generic "Page load time" [ref=e76]:
+      - generic [ref=e77]: "49"
+      - generic [ref=e78]: ms
+    - button "Toggle Component Inspector" [ref=e80] [cursor=pointer]:
+      - img [ref=e81]
